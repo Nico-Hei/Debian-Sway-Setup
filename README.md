@@ -61,6 +61,10 @@
 	4 `sudo udevadm control --reload-rules`
 	5 `sudo udevadm trigger`
 
+### Emojis
+	1 `apt install fonts-noto-color-emoji`
+	2 Restart
+	! To pic emojis I just google an emoji picker, you could also install a software and create a keybind
 
 ### Touch-Pad
 
