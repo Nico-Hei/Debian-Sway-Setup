@@ -60,7 +60,16 @@
 	3 `sudo ln -s ~/Debian-i3-Setup/Rules/99-power-profile.rules /etc/udev/rules.d/` # If you use another user than nico you need to change the 99-power-profile.rules file to match your user
 	4 `sudo udevadm control --reload-rules`
 	5 `sudo udevadm trigger`
-	
+
+
+### Touch-Pad
+
+#### Single-Tap to click
+	1 `apt install xinput`
+	2.1 `xinput list`
+	2.2 Copy name of touchpad, in my case Elan Touchpad
+	3 Paste the name into i3 config, touch-pad, after set-prop
+
 ### Display
 
 #### Eye-Comfort mode
