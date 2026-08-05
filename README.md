@@ -1,4 +1,7 @@
 # Debian-i3-Setup
+
+[Todos](https://github.com/Nico-Hei/Debian-i3-Setup/blob/main/Todo.md)
+
 ## 1. Debian installation
 	-> Debian 13.05.0
 	-> Language: English
