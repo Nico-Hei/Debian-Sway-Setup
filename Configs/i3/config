@@ -246,3 +246,6 @@ exec_always --no-startup-id xset s off
 
 # lock screen
 bindsym $mod+l exec i3lock -c 000000
+
+# Alt tab through windows
+bindsym Mod1+Tab exec --no-startup-id rofi -show window -theme /usr/share/rofi/themes/rounded-gray-dark.rasi
