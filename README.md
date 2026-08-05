@@ -79,6 +79,10 @@
 
 ### Display
 
+#### Timeout
+	When plugged in the laptop disables screensaver, when not plugged in
+	the laptop turns off displays after 5min. This is set in the SwitchPowerProfiles script.
+
 #### Eye-Comfort mode
 	1 `apt install gammastep`
 	2 `chmod a+x ~/Debian-i3-Setup/Scripts/ToggleEyeComfort.sh`

@@ -5,7 +5,6 @@
 
 # Display
     1 120(/165)HZ not available for ext. monitor
-    2 Set screen turn of time according to if the device is plugged in or not
 
 # System
     1 Bluetooth support
@@ -14,6 +13,9 @@
     4 Lockscreen
     5 Login screen
     6 Switching through tabs per desktop like on windows with alt+tab
+
+# Software
+    1 Fileshares
 
 # Audio 
     1 Finish setup
