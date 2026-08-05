@@ -79,9 +79,11 @@
 
 ### Display
 
+#### Screen saver
+	Disabled via config
+
 #### Timeout
-	When plugged in the laptop disables screensaver, when not plugged in
-	the laptop turns off displays after 5min. This is set in the SwitchPowerProfiles script.
+	When plugged in the laptop disables display timeouts. When not plugged in the laptop turns off displays after 10min(Never suspends or turns off the laptop). This is set in the SwitchPowerProfiles script.
 
 #### Eye-Comfort mode
 	1 `apt install gammastep`

@@ -63,10 +63,10 @@ tiling_drag modifier titlebar
 # bindcode $mod+40 exec --no-startup-id i3-dmenu-desktop
 
 # change focus
-bindsym $mod+j focus left
-bindsym $mod+k focus down
-bindsym $mod+i focus up
-bindsym $mod+l focus right
+#bindsym $mod+j focus left
+#bindsym $mod+k focus down
+#bindsym $mod+i focus up
+#bindsym $mod+l focus right
 
 # alternatively, you can use the cursor keys:
 bindsym $mod+Left focus left
@@ -164,10 +164,10 @@ mode "resize" {
         # Pressing right will grow the window’s width.
         # Pressing up will shrink the window’s height.
         # Pressing down will grow the window’s height.
-        bindsym j resize shrink width 30 px or 30 ppt
-        bindsym k resize grow height 30 px or 30 ppt
-        bindsym i resize shrink height 30 px or 30 ppt
-        bindsym l resize grow width 30 px or 30 ppt
+        #bindsym j resize shrink width 30 px or 30 ppt
+        #bindsym k resize grow height 30 px or 30 ppt
+        #bindsym i resize shrink height 30 px or 30 ppt
+        #bindsym l resize grow width 30 px or 30 ppt
 
         # same bindings, but for the arrow keys
         bindsym Left resize shrink width 30 px or 30 ppt
@@ -220,3 +220,9 @@ exec_always --no-startup-id xinput set-prop "Elan Touchpad" "libinput Tapping En
 
 # power profile switching (Needs to be run ones at startup)
 exec --no-startup-id ~/Debian-i3-Setup/Scripts/SwitchPowerProfiles.sh
+
+# screen saver
+exec_always --no-startup-id xset s off
+
+# lock screen
+bindsym $mod+l exec i3lock
