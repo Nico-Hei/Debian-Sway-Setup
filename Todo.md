@@ -1,4 +1,4 @@
-# Eye comfort mode:
+# Eye comfort mode
     1 SwitchPowerProfiles script only acts when a file contains the text "automatic"
     2 A hotkey(Win+Semicolon) switches the file content between "energy save", "balanced", "performance", "automatic"
     and sets the power profiles accordingly or related to the automation script
