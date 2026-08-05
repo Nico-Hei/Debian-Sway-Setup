@@ -49,6 +49,7 @@
 	1 `apt install i3blocks`
 	2 `mkdir ~/.config/i3blocks`
 	3 `ln -s ~/Debian-i3-Setup/Configs/i3blocks/* ~/.config/i3blocks/`
+	4 `chmod a+x ~/Debian-i3-Setup/Configs/i3blocks/scripts/*`
 
 	NotInUse 1 `mkdir ~/.config/i3status`
 	NotInUSe 2 `ln -s ~/Debian-i3-Setup/Configs/i3status/* ~/.config/i3status/`

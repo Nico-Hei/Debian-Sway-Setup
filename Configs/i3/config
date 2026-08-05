@@ -186,10 +186,30 @@ bindsym $mod+r mode "resize"
 # Start i3bar to display a workspace bar (plus the system information i3status
 # finds out, if available)
 bar {
-        status_command i3blocks
+        status_command SCRIPT_DIR=~/Debian-i3-Setup/Configs/i3blocks/scripts i3blocks
 }
 
-## Costum
+## Custom
+
+set $bg-dark      #121212
+set $bg-surface   #1e1e1e
+set $gray-medium  #3a3a3a
+set $gray-light   #8a8a8a
+set $text-white   #f0f0f0
+set $accent       #ffffff
+
+# class                 border          background      text            indicator       child_border
+client.focused          $accent         $bg-surface     $text-white     $gray-medium    $accent
+client.unfocused        $bg-dark        $bg-dark        $gray-light     $bg-dark        $bg-dark
+client.focused_inactive $bg-dark        $bg-dark        $gray-light     $bg-dark        $bg-dark
+client.placeholder      $bg-dark        $bg-dark        $gray-light     $bg-dark        $bg-dark
+client.urgent           $bg-surface     $gray-medium    $text-white     $gray-medium    $gray-medium
+
+default_border pixel 2
+gaps inner 2
+gaps outer 0
+
+
 
 # kill current window
 bindsym $mod+Delete kill
@@ -210,7 +230,7 @@ exec --no-startup-id ~/Debian-i3-Setup/Scripts/ScreenLayout.sh
 bindsym $mod+d exec --no-startup-id rofi -show drun -theme /usr/share/rofi/themes/rounded-gray-dark.rasi
 
 # eye comfort toggle
-bindsym $mod+period exec ~/Debian-i3-Setup/Scripts/ToggleEyeComfort.sh
+bindsym $mod+period exec --no-startup-id ~/Debian-i3-Setup/Scripts/ToggleEyeComfort.sh
 
 # suspend
 bindsym $mod+p exec systemctl suspend
@@ -225,4 +245,4 @@ exec --no-startup-id ~/Debian-i3-Setup/Scripts/SwitchPowerProfiles.sh
 exec_always --no-startup-id xset s off
 
 # lock screen
-bindsym $mod+l exec i3lock
+bindsym $mod+l exec i3lock -c 000000

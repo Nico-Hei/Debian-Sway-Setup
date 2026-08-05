@@ -5,6 +5,7 @@
 
 # Display
     1 120(/165)HZ not available for ext. monitor
+    2 Brightness up/down
 
 # System
     1 Bluetooth support
