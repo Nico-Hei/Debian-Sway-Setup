@@ -83,7 +83,7 @@ input type:keyboard {
     bindsym $mod+Return exec ghostty
 
     # Kill focused window
-    bindsym $mod+Shift+q kill
+    bindsym $mod+Delete kill
 
     # Start your launcher
     bindsym $mod+d exec $menu
