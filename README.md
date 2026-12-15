@@ -53,6 +53,11 @@
 
 ### iwlwifi firmware (my laptop uses the latest gen intel core ultra 300 series and the wifi doesnt work out of the box)
 
+1 `sudo apt update
+sudo apt install -t trixie-backports linux-image-amd64 firmware-iwlwifi`
+
+2 `sudo reboot`
+
 ### i3 Status-Bar
 	1 `apt install i3blocks`
 	2 `mkdir ~/.config/i3blocks`
