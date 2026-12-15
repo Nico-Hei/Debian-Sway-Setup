@@ -61,12 +61,18 @@ output DP-4 {
 #
 # Example configuration:
 #
-input "5349:25870:ZNT0001:00_14E5:650E_Touchpad" {
+input type:touchpad {
 	dwt enabled
 	tap enabled
 	natural_scroll enabled
 	middle_emulation enabled
+    pointer_accel 0.5
 }
+
+input type:mouse {
+    accel_profile flat
+}
+
 #
 # You can get the names of your inputs by running: swaymsg -t get_inputs
 # Read `man 5 sway-input` for more information about this section.
