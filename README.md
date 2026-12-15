@@ -38,7 +38,7 @@ apt install sddm //
 ln -s ~/Debian-Sway-Setup/Configs/Sway/config ~/.config/sway/config
 ```
 
-## Debian configuration
+## Debian/Sway configuration
 
 ### Git
 ```
@@ -113,7 +113,33 @@ to see active connection(wired/wifi)
 
 even if ip a shows both network interfaces as up only 1 is being used
 
+### Audio
+#### Setup
+```
+sudo apt install pipewire wireplumber pipewire-pulse pipewire-alsa
+
+sudo apt install firmware-sof-signed firmware-linux-nonfree alsa-utils
+
+systemctl --user --now enable pipewire pipewire-pulse wireplumber
+```
+
+#### Notes
+If no sound device gets recognized try to install
+the latest sof version yourself
+
+https://github.com/thesofproject/sof-bin/releases
+
+```
+tar xzf sof-bin-v2.15.1.tar.gz
+
+cd sof-bin-v2.15.1
+
+./install.sh
+```
+
 ### Software
 `sudo apt install snapd` package manager
 
 `sudo snap install ghostty --classic` terminal
+
+`sudo apt install pavucontrol` audio manager

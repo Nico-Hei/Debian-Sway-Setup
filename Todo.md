@@ -13,3 +13,5 @@ Snapshots
 Resolve Boot warnings
 
 Setup vm for school
+
+fix audio stuff
