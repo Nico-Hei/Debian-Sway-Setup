@@ -89,6 +89,14 @@ nmcli device wifi list
 nmcli device wifi connect "Wifi-Name" --ask
 ```
 
+#### Notes
+```
+ip route get 1.1.1.1
+```
+to see active connection(wired/wifi)
+
+even if ip a shows both network interfaces as up only 1 is being used
+
 ### i3 Status-Bar
 	1 `apt install i3blocks`
 	2 `mkdir ~/.config/i3blocks`
