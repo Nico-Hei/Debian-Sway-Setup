@@ -9,7 +9,7 @@
 	-> Language Settings: US
 	-> Keymap: German
 
-	-> Hostname: Sinkpad 😂
+	-> Hostname: macbook
 	-> Host Domain: speedport.ip (My Homerouters local domain)
 	-> Leave root password empty so the initial admin privileges will go to my own user
 
@@ -44,6 +44,14 @@
 		-> Login with Github
 	4 In root folder: `git clone <this repo>`
 	5 `ln -s ~/Debian-i3-Setup/Configs/i3 ~/.config/i3`
+
+### trixie backports (to install newer firmware)
+	1 `sudo ln -s ~/Debian-i3-Setup/Configs/Debian/apt/sources.list.d/debian-backports.sources /etc/apt/sources.list.d/debian-backports.sources`
+	2 `sudo apt update`
+	
+	= To install backport software use `apt install -t trixie-backports <package>`
+
+### iwlwifi firmware (my laptop uses the latest gen intel core ultra 300 series and the wifi doesnt work out of the box)
 
 ### i3 Status-Bar
 	1 `apt install i3blocks`
