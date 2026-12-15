@@ -26,20 +26,16 @@
 #### Setup:
 ```
 X-Server installation (Handles Video, Mouse, Keyboard stuff):
-
 apt install xorg
 
 i3-Server installation(requires a X-Server):
-
 apt install i3
 
 display manager installation (to automatically start xorg and to show a visual login screen):
-
 apt install lightdm
-```
 
-#### Notes:
-Everything else is found either in the uploaded config files or will be written down below
+ln -s ~/Debian-i3-Setup/Configs/i3 ~/.config/i3
+```
 
 ## 3. i3 / Debian configuration
 
@@ -50,7 +46,6 @@ Everything else is found either in the uploaded config files or will be written 
 	3 `apt install gh` (Github Client)
 		-> Login with Github
 	4 In root folder: `git clone <this repo>`
-	5 `ln -s ~/Debian-i3-Setup/Configs/i3 ~/.config/i3`
 
 ### trixie backports (to install newer firmware)
 	1 `sudo ln -s ~/Debian-i3-Setup/Configs/Debian/apt/sources.list.d/debian-backports.sources /etc/apt/sources.list.d/debian-backports.sources`
