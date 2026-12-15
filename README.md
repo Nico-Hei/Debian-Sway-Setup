@@ -35,7 +35,7 @@ sudo apt install sway
 display manager installation (to automatically start wayland and to show a visual login screen):
 apt install sddm //
 
-ln -s ~/Debian-Sway-Setup/Configs/Sway ~/.config/sway
+ln -s ~/Debian-Sway-Setup/Configs/Sway/config ~/.config/sway/config
 ```
 
 ## Debian configuration
