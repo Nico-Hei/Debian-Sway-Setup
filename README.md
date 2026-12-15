@@ -51,6 +51,11 @@
 	
 	= To install backport software use `apt install -t trixie-backports <package>`
 
+### intel xe graphics
+1 `sudo apt install -t trixie-backports firmware-intel-graphics`
+2 `sudo update-initramfs -u -k all`
+3 `sudo reboot`
+
 ### iwlwifi firmware (my laptop uses the latest gen intel core ultra 300 series and the wifi doesnt work out of the box)
 
 1 `sudo apt update
