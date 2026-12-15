@@ -55,7 +55,7 @@ Clone repo to root folder: git clone <this repo>
 
 ### Trixie backports (to install newer firmware)
 ```
-sudo ln -s ~/Debian-i3-Setup/Configs/Debian/apt/sources.list.d/debian-backports.sources /etc/apt/sources.list.d/debian-backports.sources
+sudo ln -s ~/Debian-Sway-Setup/Configs/Debian/apt/sources.list.d/debian-backports.sources /etc/apt/sources.list.d/debian-backports.sources
 
 sudo apt update
 	
@@ -92,7 +92,7 @@ Change: [ifupdown]
 to =true
 
 // Priority for wifi to low (No wifi and ethernet at the same time)
-sudo ln -s ~/Debian-i3-Setup/Configs/Debian/etc/NetworkManager/conf.d/99-wifi-metric.conf /etc/NetworkManager/conf.d/99-wifi-metric.conf
+sudo ln -s ~/Debian-Sway-Setup/Configs/Debian/etc/NetworkManager/conf.d/99-wifi-metric.conf /etc/NetworkManager/conf.d/99-wifi-metric.conf
 
 sudo reboot
 ```
