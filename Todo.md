@@ -11,3 +11,5 @@ New mouse cursor img
 Snapshots
 
 Resolve Boot warnings
+
+Setup vm for school
