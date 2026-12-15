@@ -63,6 +63,32 @@ sudo apt install -t trixie-backports linux-image-amd64 firmware-iwlwifi`
 
 2 `sudo reboot`
 
+### Network
+#### Setup
+```
+sudo apt install network-manager
+sudo systemctl enable NetworkManager
+sudo systemctl disable systemd-networkd
+
+sudo nano /etc/NetworkManager/NetworkManager.conf 
+Change: [ifupdown]
+		managed=false 
+to =true
+
+// Priority for wifi to low (No wifi and ethernet at the same time)
+sudo ln -s ~/Debian-i3-Setup/Configs/Debian/etc/NetworkManager/conf.d/99-wifi-metric.conf /etc/NetworkManager/conf.d/99-wifi-metric.conf
+
+sudo reboot
+```
+
+#### Usage
+```
+nmcli radio wifi on
+nmcli device wifi list
+
+nmcli device wifi connect "Wifi-Name" --ask
+```
+
 ### i3 Status-Bar
 	1 `apt install i3blocks`
 	2 `mkdir ~/.config/i3blocks`
