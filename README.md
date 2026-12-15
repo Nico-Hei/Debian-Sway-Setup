@@ -22,17 +22,24 @@
 	-> No desktop environment
 	-> Standard system utilities
 
-## 2. i3 installation
-	-> X-Server installation (Handles Video, Mouse, Keyboard stuff)
-		`apt install xorg`
+### i3
+#### Setup:
+```
+X-Server installation (Handles Video, Mouse, Keyboard stuff):
 
-	-> i3-Server installation(requires a X-Server)
-		`apt install i3`
+apt install xorg
 
-	-> display manager installation (to automatically start xorg and to show a visual login screen)
-		`apt install lightdm`
+i3-Server installation(requires a X-Server):
 
-=> Everything else is found either in the uploaded config files or will be written down below
+apt install i3
+
+display manager installation (to automatically start xorg and to show a visual login screen):
+
+apt install lightdm
+```
+
+#### Notes:
+Everything else is found either in the uploaded config files or will be written down below
 
 ## 3. i3 / Debian configuration
 
