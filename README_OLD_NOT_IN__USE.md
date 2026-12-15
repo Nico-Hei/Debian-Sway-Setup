@@ -1,0 +1,114 @@
+// Not in use right now
+#### Power-Profiles (AC -> Performance, No AC -> Balanced)
+	1 `apt install power-profiles-daemon`
+	2 `chmod a+x ~/Debian-i3-Setup/Scripts/SwitchPowerProfiles.sh`
+	3 `sudo ln -s ~/Debian-i3-Setup/Rules/99-power-profile.rules /etc/udev/rules.d/` # If you use another user than nico you need to change the 99-power-profile.rules file to match your user
+	4 `sudo udevadm control --reload-rules`
+	5 `sudo udevadm trigger`
+//
+
+// Not in use right now
+#### Emojis
+	1 `apt install fonts-noto-color-emoji`
+	2 Restart
+	! To pic emojis I just google an emoji picker, you could also install a software and create a keybind
+//
+
+// 
+### Touch-Pad
+
+#### Single-Tap to click
+	1 `apt install xinput`
+	2.1 `xinput list`
+	2.2 Copy name of touchpad, in my case Elan Touchpad
+	3 Paste the name into i3 config, touch-pad, after set-prop
+
+### Display
+
+#### Screen saver
+	Disabled via config
+
+#### Timeout
+	When plugged in the laptop disables display timeouts. When not plugged in the laptop turns off displays after 10min(Never suspends or turns off the laptop). This is set in the SwitchPowerProfiles script.
+
+#### Eye-Comfort mode
+	1 `apt install gammastep`
+	2 `chmod a+x ~/Debian-i3-Setup/Scripts/ToggleEyeComfort.sh`
+	! You can now use the shortcut Win+Period to enable or disable(toggle) eye comfort mode
+	I manually configured the eye comfort level (2500k, default is 6500k). It has to be set in the script to be changed.
+
+### Audio (The most anoying thing in existens)
+	I use 1 monitor with audio via hdmi/dp, my internal laptop speakers, my jack hadphones, and sometimes a bluetooth speaker.
+
+	#### STEP 1:
+		1.1 `apt install pipewire-audio wireplumber`
+		1.2 `systemctl --user enable --now pipewire wireplumber`
+		1.3 `apt install firmware-sof-signed firmware-linux-nonfree` (Intel audio drivers)
+	
+	### STEP 2:
+		2.1 `apt install alsa-utils` (alsamixer)
+		---
+		2.2.1 Open alsamixer
+		2.2.2 Press f6 and select correct audio codec (Realtek)
+		2.2.3 Unmute everything
+		2.2.4 Select auto-mute and disable it
+		2.2.5 Press escape to exit
+
+	1--- Maybe not required anymore, audio setup is work in progress rn
+	### STEP 3 ("No I dont want to disable my speakers when also using headphone jack!"):
+		3.1 `mkdir -p ~/.config/wireplumber/wireplumber.conf.d/`
+		3.2 `ln -s ~/Debian-i3-Setup/Configs/Wireplumber/99-ignore-jack.conf ~/.config/wireplumber/wireplumber.conf.d/`
+		---
+		3.3.1 Open hdajackretask as root
+		3.3.2 Select correct audio codes (Realtek)
+		3.3.3 Check "Show unconnected pins"
+		3.3.4 Find internal speaker and check override
+		3.3.5 Click "Apply now" then "Install boot override"
+		---
+		3.4 `systemctl --user restart pipewire wireplumber`
+	1---
+
+	### STEP 4:
+		4.1 `apt install pavucontrol`
+		4.1.1 Click on "Configuration" 
+		4.1.2 Set "Built-in Audio" to "Pro Audio"
+
+---
+
+## 4. Software installation
+	- Browser(Firefox): `apt install firefox-esr`
+
+	- Password Manager(Bitwarden): 
+		1 `wget -O bitwarden.deb "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bitwarden.com/download/%3Fapp%3Ddesktop%26platform%3Dlinux%26variant%3Ddeb&ved=2ahUKEwjaxsq2t92VAxVkQvEDHd_RH18QFnoECA4QAQ&usg=AOvVaw3xLFvdu0SraodYpFH40PxU"`
+		2 `apt install ./bitwarden.deb`
+
+	- Terminal(Alacritty): `apt install alacritty`
+		-> New themes(Currently in use is "linux"): https://github.com/alacritty/alacritty-theme
+		1 `mkdir ~/.config/alacritty`
+		2 `ln -s ~/Debian-i3-Setup/Configs/Alacritty/* ~/.config/alacritty/`
+
+	- Displaymanager(Arandr): `apt install arandr`
+
+	- Filemanager(Thunar): `apt install thunar`
+
+	- Programlauncher(Rofi): `apt install rofi`
+		-> New themes(Currently in use rounded-gray-dark): https://github.com/newmanls/rofi-themes-collection/tree/master
+		1 `mkdir /usr/share/rofi/themes`
+		2 `sudo ln -s ~/Debian-i3-Setup/Configs/Rofi/Themes/* /usr/share/rofi/themes/`
+
+	- Code & Default Text Editor(Visual Studio): 
+		1 `wget -O vs_code.deb "https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64"`
+		2 `apt install ./vs_code.deb`
+
+	- Encryption(VeraCrypt(To access my encrypted devices)): download deb from veracrypt website
+		1 `wget -O veracrypt.deb "https://launchpad.net/veracrypt/trunk/1.26.29/+download/veracrypt-1.26.29-Debian-13-amd64.deb"`
+		2 `apt install ./veracrypt.deb`
+	
+	- Hardwaremonitor(HTOP): `apt install htop`
+
+	- SSH manager(Putty): `apt install putty`
+	
+	### All in one (Use in Downloads folder)
+	`wget -O vs_code.deb "https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64" && wget -O veracrypt.deb "https://launchpad.net/veracrypt/trunk/1.26.29/+download/veracrypt-1.26.29-Debian-13-amd64.deb" && wget -O bitwarden.deb "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bitwarden.com/download/%3Fapp%3Ddesktop%26platform%3Dlinux%26variant%3Ddeb&ved=2ahUKEwjaxsq2t92VAxVkQvEDHd_RH18QFnoECA4QAQ&usg=AOvVaw3xLFvdu0SraodYpFH40PxU" && sudo apt install -y firefox-esr alacritty arandr thunar rofi ./vs_code.deb ./veracrypt.deb ./bitwarden.deb htop putty`
+
+---
