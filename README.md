@@ -39,7 +39,7 @@
 ### Git
 	1 `apt install git`
 	2 `git config --global --edit`
-		-> Name: Nico, Email: nico@sinkpad.local
+		-> Name: Nico, Email: nico@macbook.local
 	3 `apt install gh` (Github Client)
 		-> Login with Github
 	4 In root folder: `git clone <this repo>`
