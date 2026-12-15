@@ -112,3 +112,8 @@ ip route get 1.1.1.1
 to see active connection(wired/wifi)
 
 even if ip a shows both network interfaces as up only 1 is being used
+
+### Software
+`sudo apt install snapd` package manager
+
+`sudo snap install ghostty --classic` terminal

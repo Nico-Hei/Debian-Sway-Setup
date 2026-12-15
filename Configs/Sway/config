@@ -37,11 +37,13 @@ include /etc/sway/config-vars.d/*
 output eDP1 {
 	mode 1920x1200@60.003Hz
 	pos 2560 0
+    scale 2
 }
 
 output DP-4 {
 	mode 2560x1440@164.802Hz
 	pos 0 0
+    scale 1
 }
 
 ### Idle configuration
@@ -237,11 +239,12 @@ bindsym $mod+r mode "resize"
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-    position top
+    position bottom
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
-    status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+    #status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+    status_command while date +'%d.%m.%Y %X'; do sleep 1; done
 
     colors {
         statusline #ffffff
