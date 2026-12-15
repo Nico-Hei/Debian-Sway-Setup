@@ -7,3 +7,7 @@ Battery cap at 90%
 Performance/Balanced mode
 
 New mouse cursor img
+
+Snapshots
+
+Resolve Boot warnings
