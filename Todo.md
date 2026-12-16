@@ -15,3 +15,15 @@ Resolve Boot warnings
 Setup vm for school
 
 fix audio stuff
+
+dpi scaling fix
+
+scaling in general
+
+Color theme
+
+Tray windows like theme
+-> Should only appear on main display when connected to second monitor
+-> icons
+
+I want to alt+tab

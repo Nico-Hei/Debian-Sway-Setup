@@ -31,6 +31,9 @@ Standard system utilities
 Sway/Wayland installation (Handles Video, Mouse, Keyboard stuff):
 sudo apt install sway
 
+X11 Tools:
+sudo apt install xwayland
+
 // Not in use right now
 display manager installation (to automatically start wayland and to show a visual login screen):
 apt install sddm //
@@ -113,6 +116,15 @@ to see active connection(wired/wifi)
 
 even if ip a shows both network interfaces as up only 1 is being used
 
+Creating connection for schools wifi:
+```
+Security: WPA/WPA2 Enterprise
+Authentication: Protected EAP (PEAP)
+<Checkbox> No CA certificate is required: Yes
+Username:
+Password:
+```
+
 ### Audio
 #### Setup
 ```
@@ -143,3 +155,12 @@ cd sof-bin-v2.15.1
 `sudo snap install ghostty --classic` terminal
 
 `sudo apt install pavucontrol` audio manager
+
+#### Fuzzel
+Software menu
+
+```
+sudo apt install fuzzel
+
+ln -s ~/Debian-Sway-Setup/Configs/Fuzzel/fuzzel.ini ~/.config/fuzzel/fuzzel.ini
+```
