@@ -246,19 +246,30 @@ bindsym $mod+r mode "resize"
 # Status Bar:
 #
 # Read `man 5 sway-bar` for more information about this section.
+
+#bar {
+#    position bottom
+#    height 44
+#    font pango:Segoe UI Variable, Noto Sans 10
+#    pango_markup enabled
+#    separator_symbol " "
+
+#    colors {
+#        background #202020e6
+#        statusline #f3f3f3
+#        separator  #383838
+
+#        # class            border    bg        text
+#        focused_workspace  #4cc2ff   #2d2d2d   #ffffff
+#        active_workspace   #383838   #262626   #e2e2e2
+#        inactive_workspace #202020   #202020   #9e9e9e
+#        urgent_workspace   #ff99a4   #442726   #ffffff
+#        binding_mode       #4cc2ff   #2d2d2d   #ffffff
+#    }
+#}
+
 bar {
-    position bottom
-
-    # When the status_command prints a new line to stdout, swaybar updates.
-    # The default just shows the current date and time.
-    #status_command while date +'%Y-%m-%d %X'; do sleep 1; done
-    status_command while date +'%d.%m.%Y %X'; do sleep 1; done
-
-    colors {
-        statusline #c7d5e0
-        background #171a21
-        inactive_workspace #171a21 #171a21 #ffffff
-    }
+    swaybar_command waybar
 }
 
 include /etc/sway/config.d/*

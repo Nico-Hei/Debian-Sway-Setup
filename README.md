@@ -164,3 +164,14 @@ sudo apt install fuzzel
 
 ln -s ~/Debian-Sway-Setup/Configs/Fuzzel/fuzzel.ini ~/.config/fuzzel/fuzzel.ini
 ```
+
+####
+Traybar
+
+```
+sudo apt install waybar
+
+mkdir ~/.config/waybar
+
+ln -s ~/Debian-Sway-Setup/Configs/Waybar/* ~/.config/waybar/
+```
