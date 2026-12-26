@@ -152,9 +152,21 @@ cd sof-bin-v2.15.1
 ### Software
 `sudo apt install snapd` package manager
 
-`sudo snap install ghostty --classic` terminal
-
 `sudo apt install pavucontrol` audio manager
+
+#### Foot
+Terminal
+
+```
+sudo snap install foot
+
+mkdir -p ~/.config/foot
+
+ln -s ~/Debian-Sway-Setup/Configs/Foot/foot.ini ~/.config/foot/foot.ini
+
+Font:
+sudo apt install fonts-cascadia-code
+```
 
 #### Fuzzel
 Software menu
